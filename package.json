@@ -65,7 +65,7 @@
     "ajv": "^8.12.0",
     "cosmiconfig": "^8.2.0",
     "detect-indent": "^6.1.0",
-    "minimatch": "^9.0.3",
+    "minimatch": "^11.0.10",
     "yargs": "^17.7.2"
   },
   "devDependencies": {
@@ -87,7 +87,7 @@
     "lint-staged": "^13.2.3",
     "mocha": "^10.2.0",
     "nyc": "^15.1.0",
-    "rimraf": "^5.0.1",
+    "rimraf": "^6.1.4",
     "rollup": "^3.27.1",
     "rollup-plugin-api-extractor": "0.2.5",
     "rollup-plugin-copy": "^3.4.0",
